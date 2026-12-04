@@ -1,0 +1,129 @@
+/* =====================================================================
+   COLÉGIO EVOLUÇÃO — script.js
+   ===================================================================== */
+
+/* ---------- CONFIGURAÇÕES (ALTERE AQUI) ---------- */
+// ALTERE AQUI O NÚMERO DO WHATSAPP: código do país + DDD + número, só dígitos
+const WHATSAPP_NUMERO = "5582991699191";
+// ALTERE AQUI A MENSAGEM QUE JÁ APARECE ESCRITA NO WHATSAPP
+const WHATSAPP_MENSAGEM = "Olá! Gostaria de saber mais sobre o Colégio Evolução e as matrículas 2027.";
+
+document.addEventListener("DOMContentLoaded", () => {
+
+  /* Links do WhatsApp (todo elemento com data-whatsapp) */
+  const urlWhats = `https://wa.me/${WHATSAPP_NUMERO}?text=${encodeURIComponent(WHATSAPP_MENSAGEM)}`;
+  document.querySelectorAll("[data-whatsapp]").forEach(a => {
+    a.href = urlWhats; a.target = "_blank"; a.rel = "noopener";
+  });
+
+  /* Formulário de matrícula: prepara uma mensagem para o WhatsApp da escola */
+  const matriculaForm = document.getElementById("matriculaForm");
+  const matriculaStatus = document.getElementById("matriculaStatus");
+  const matriculaAlternativa = document.getElementById("matriculaAlternativa");
+  matriculaForm.addEventListener("submit", e => {
+    e.preventDefault();
+    const dados = new FormData(matriculaForm);
+    const mensagem = [
+      "Olá! Gostaria de informações sobre matrícula no Colégio Evolução.",
+      `Nome da mãe ou responsável: ${dados.get("nomeResponsavel").toString().trim()}`,
+      `Nome da criança ou estudante: ${dados.get("nomeFilha").toString().trim()}`,
+      `Série/ano desejado: ${dados.get("serieDesejada").toString().trim()}`
+    ].join("\n");
+    const url = `https://wa.me/${WHATSAPP_NUMERO}?text=${encodeURIComponent(mensagem)}`;
+    const janela = window.open(url, "_blank");
+    matriculaStatus.hidden = false;
+    if (janela) {
+      janela.opener = null;
+      matriculaStatus.textContent = "O WhatsApp foi aberto com a mensagem pronta. Revise os dados e toque em enviar.";
+      matriculaAlternativa.hidden = true;
+    } else {
+      matriculaStatus.textContent = "O navegador bloqueou a nova janela. Use o link abaixo para abrir o WhatsApp.";
+      matriculaAlternativa.href = url;
+      matriculaAlternativa.hidden = false;
+    }
+  });
+
+  /* Ano automático no rodapé */
+  document.getElementById("ano").textContent = new Date().getFullYear();
+
+  /* Menu hambúrguer */
+  const burger = document.getElementById("burger");
+  const menu = document.getElementById("menu");
+  const fecharMenu = () => { menu.classList.remove("aberto"); burger.setAttribute("aria-expanded", "false"); };
+  burger.addEventListener("click", () => {
+    const abrir = !menu.classList.contains("aberto");
+    menu.classList.toggle("aberto", abrir);
+    burger.setAttribute("aria-expanded", String(abrir));
+  });
+  menu.querySelectorAll("a").forEach(a => a.addEventListener("click", fecharMenu));
+  document.addEventListener("keydown", e => { if (e.key === "Escape") { fecharMenu(); fecharModal(); } });
+
+  /* Destaque do item do menu conforme a seção visível */
+  const links = [...document.querySelectorAll(".nav__link")];
+  const secoes = links.map(l => document.querySelector(l.getAttribute("href")));
+  if ("IntersectionObserver" in window) {
+    const obs = new IntersectionObserver(entradas => {
+      entradas.forEach(en => {
+        if (en.isIntersecting) {
+          const i = secoes.indexOf(en.target);
+          if (i > -1) links.forEach((l, j) => l.classList.toggle("is-active", i === j));
+        }
+      });
+    }, { rootMargin: "-45% 0px -50% 0px" });
+    secoes.forEach(s => s && obs.observe(s));
+
+    /* Animação discreta de entrada nos blocos */
+    const alvos = document.querySelectorAll(".galeria3, .cards3, .duas-colunas, .galeria-grid, .faixa__lista");
+    const obs2 = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add("visivel"); obs2.unobserve(e.target); }
+    }), { threshold: .12 });
+    alvos.forEach(a => { a.classList.add("reveal"); obs2.observe(a); });
+  }
+
+  /* Modal: ampliar fotos e tocar vídeos */
+  const modal = document.getElementById("modal");
+  const conteudo = document.getElementById("modalConteudo");
+  function abrirModal(html) { conteudo.innerHTML = html; conteudo.classList.toggle("modal__conteudo--video", html.startsWith("<video")); modal.hidden = false; document.body.style.overflow = "hidden"; }
+  function fecharModal() { if (modal.hidden) return; modal.hidden = true; conteudo.innerHTML = ""; conteudo.classList.remove("modal__conteudo--video"); document.body.style.overflow = ""; }
+  window.fecharModal = fecharModal;
+  document.getElementById("modalFechar").addEventListener("click", fecharModal);
+  modal.addEventListener("click", e => { if (e.target === modal) fecharModal(); });
+
+  document.querySelectorAll(".thumb").forEach(b => b.addEventListener("click", () => {
+    const alt = b.querySelector("img").alt;
+    abrirModal(`<img src="${b.dataset.full}" alt="${alt}">`);
+  }));
+
+  /* Banner com pontos no celular */
+  const slides = [...document.querySelectorAll(".hero__slide")];
+  const dots = [...document.querySelectorAll(".hero__dots button")];
+  let slideAtual = 0;
+  let slideTimer;
+  const irParaSlide = (n) => {
+    if (!slides.length) return;
+    slideAtual = (n + slides.length) % slides.length;
+    slides.forEach((s, i) => s.classList.toggle("is-active", i === slideAtual));
+    dots.forEach((d, i) => {
+      d.classList.toggle("is-on", i === slideAtual);
+      d.setAttribute("aria-selected", String(i === slideAtual));
+    });
+  };
+  dots.forEach((d, i) => d.addEventListener("click", () => irParaSlide(i)));
+  const reduzirMovimento = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const telaPequena = () => window.matchMedia("(max-width: 820px)").matches;
+  const ligarSlides = () => {
+    clearInterval(slideTimer);
+    if (reduzirMovimento || !telaPequena()) return;
+    slideTimer = setInterval(() => irParaSlide(slideAtual + 1), 5500);
+  };
+  ligarSlides();
+  window.addEventListener("resize", ligarSlides);
+
+  document.querySelectorAll(".video").forEach(b => b.addEventListener("click", () => {
+    if (b.dataset.youtube) {
+      abrirModal(`<iframe src="https://www.youtube.com/embed/${b.dataset.youtube}?autoplay=1&rel=0" title="Vídeo" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`);
+    } else if (b.dataset.arquivo) {
+      abrirModal(`<video src="${b.dataset.arquivo}" width="576" height="1024" controls autoplay playsinline></video>`);
+    }
+  }));
+});

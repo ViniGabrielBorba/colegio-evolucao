@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- SEO: ALTERE título e descrição conforme necessário -->
+  <title>Colégio Evolução | Educação Infantil e Ensino Fundamental em Porto Calvo - AL</title>
+  <meta name="description" content="Desde 2004, o Colégio Evolução acompanha estudantes da Educação Infantil ao Ensino Fundamental II em Porto Calvo, Alagoas.">
+  <meta name="theme-color" content="#0b2a5b">
+  <meta property="og:title" content="Colégio Evolução">
+  <meta property="og:description" content="Educação que transforma. Valores que acompanham.">
+  <meta property="og:type" content="website">
+  <!-- ALTERE AQUI A IMAGEM DE COMPARTILHAMENTO (WhatsApp/Facebook) -->
+  <meta property="og:image" content="assets/img/banner-escola.jpeg">
+  <!-- ALTERE AQUI O ÍCONE DA ABA (favicon) -->
+  <link rel="icon" href="assets/icons/favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20261204-4">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- ===================== CABEÇALHO ===================== -->
+  <header class="header" id="topo">
+    <div class="container header__inner">
+
+      <!-- ALTERE AQUI A LOGO DA ESCOLA
+           Para usar sua imagem: apague o <span class="logo__texto"> abaixo e coloque
+           <img src="assets/img/logo.png" alt="Colégio Evolução" height="48"> dentro do link. -->
+      <a class="logo" href="#inicio" aria-label="Colégio Evolução - início">
+        <img src="assets/img/logo.png" alt="Colégio Evolução" width="210" height="64">
+      </a>
+
+      <!-- MENU (cada href aponta para o id de uma seção) -->
+      <nav class="nav" id="menu" aria-label="Menu principal">
+        <a href="#inicio" class="nav__link is-active">Início</a>
+        <a href="#colegio" class="nav__link">O Colégio</a>
+        <a href="#ensino" class="nav__link">Ensino</a>
+        <a href="#projetos" class="nav__link">Projetos</a>
+        <a href="#matriculas" class="nav__link">Matrículas</a>
+        <a href="#contato" class="nav__link">Contato</a>
+        <!-- Botão que aparece dentro do menu só no celular -->
+        <a href="#matriculas" class="btn btn--laranja nav__cta-mobile">MATRÍCULAS 2027</a>
+      </nav>
+
+      <!-- ALTERE AQUI o texto/link do botão de matrículas -->
+      <a href="#matriculas" class="btn btn--laranja header__cta">MATRÍCULAS 2027</a>
+
+      <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ===================== BANNER (HERO) ===================== -->
+    <section class="hero" id="inicio">
+      <div class="hero__media" id="heroSlides">
+        <!-- ALTERE AQUI AS FOTOS DO BANNER. A primeira aparece no computador.
+             No celular, os pontos abaixo dos botões trocam as fotos. -->
+        <img class="hero__slide is-active" src="assets/img/banner-escola.jpeg" alt="Alunos do Colégio Evolução estudando" fetchpriority="high">
+        <img class="hero__slide" src="assets/img/aluna-abc.jpeg" alt="Aluna da Educação Infantil em uniforme escolar">
+        <img class="hero__slide" src="assets/img/aluna-alfabetizacao.jpeg" alt="Aluna com cartaz sobre alfabetização">
+      </div>
+      <div class="hero__overlay"></div>
+
+      <div class="container hero__inner">
+        <div class="hero__texto">
+          <!-- ALTERE AQUI OS TEXTOS DO BANNER -->
+          <h1>Educação que<br>transforma.<span>Valores que acompanham.</span></h1>
+          <p>Da Educação Infantil ao Ensino Fundamental II, cada etapa é uma oportunidade de aprender, descobrir e crescer com confiança.</p>
+          <div class="hero__botoes">
+            <a href="#colegio" class="btn btn--laranja">QUERO CONHECER</a>
+            <!-- O link do WhatsApp é definido no script.js (variável WHATSAPP_NUMERO) -->
+            <a href="#contato" class="btn btn--contorno" data-whatsapp>FALE COM A ESCOLA</a>
+          </div>
+          <div class="hero__dots" role="tablist" aria-label="Fotos do banner">
+            <button type="button" class="is-on" aria-label="Foto 1"></button>
+            <button type="button" aria-label="Foto 2"></button>
+            <button type="button" aria-label="Foto 3"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FAIXA DE DIFERENCIAIS ===================== -->
+    <section class="faixa" aria-label="Diferenciais">
+      <ul class="container faixa__lista">
+        <li>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 12c-4-3-10-4-17-3v26c7-1 13 0 17 3 4-3 10-4 17-3V9c-7-1-13 0-17 3z"/><path d="M24 12v26"/></svg>
+          <span>Ensino de qualidade</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="16" r="6"/><path d="M12 38c0-7 5-12 12-12s12 5 12 12"/><circle cx="9" cy="21" r="4"/><circle cx="39" cy="21" r="4"/><path d="M3 36c0-5 3-8 7-8M45 36c0-5-3-8-7-8"/></svg>
+          <span>Professores qualificados</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 41S6 30 6 17c0-6 4-10 9-10 4 0 7 2 9 6 2-4 5-6 9-6 5 0 9 4 9 10 0 13-18 24-18 24z"/></svg>
+          <span>Ambiente acolhedor</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ===================== APRESENTAÇÃO + GALERIA ===================== -->
+    <section class="secao" id="apresentacao">
+      <div class="container">
+        <h2 class="titulo">Aprender, crescer e evoluir juntos</h2>
+        <div class="galeria3">
+          <!-- ALTERE AQUI A PRIMEIRA FOTO DA GALERIA (1200x800px, proporção 3:2) -->
+          <figure class="card-foto"><img class="foto-vertical" src="assets/img/aluna-abc.jpeg" alt="Aluna da Educação Infantil em uniforme escolar" loading="lazy"></figure>
+          <!-- ALTERE AQUI A SEGUNDA FOTO DA GALERIA -->
+          <figure class="card-foto"><img class="foto-vertical" src="assets/img/aluna-alfabetizacao.jpeg" alt="Aluna com cartaz sobre alfabetização" loading="lazy"></figure>
+          <!-- ALTERE AQUI A TERCEIRA FOTO DA GALERIA -->
+          <figure class="card-foto"><img src="assets/img/feira-empreendedorismo.jpeg" alt="Alunos e equipe em atividade da feira de empreendedorismo" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Faixa da cidade, como no layout de referência (onda laranja + azul) -->
+    <div class="cidade">
+      <svg class="cidade__onda" viewBox="0 0 1440 78" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="#f7861b" d="M0,78 L0,34 C220,72 400,6 680,30 C980,56 1180,8 1440,38 L1440,78 Z"/>
+        <path fill="#0b2a5b" d="M0,78 L0,50 C240,76 460,28 740,48 C1020,68 1220,34 1440,54 L1440,78 Z"/>
+      </svg>
+      <p class="cidade__barra"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg> Porto Calvo - AL</p>
+    </div>
+
+    <!-- ===================== O COLÉGIO ===================== -->
+    <section class="secao secao--cinza" id="colegio">
+      <div class="container">
+        <h2 class="titulo">O Colégio</h2>
+
+        <div class="duas-colunas">
+          <div>
+            <!-- ALTERE AQUI O TEXTO DE APRESENTAÇÃO -->
+            <h3>Apresentação</h3>
+            <p>O Colégio Evolução acompanha estudantes da Educação Infantil ao Ensino Fundamental II. Aqui, aprender é também explorar interesses, desenvolver autonomia e construir relações de respeito e confiança.</p>
+            <h3>Nossa história</h3>
+            <p>Desde 2004, o Colégio Evolução faz parte da trajetória de famílias de Porto Calvo. São mais de duas décadas dedicadas à educação, ao desenvolvimento dos estudantes e à parceria com a comunidade.</p>
+          </div>
+          <!-- ALTERE AQUI A IMAGEM DA ESTRUTURA ESCOLAR -->
+          <figure class="card-foto card-foto--alto"><img src="assets/img/feira-empreendedorismo.jpeg" alt="Alunos e equipe em atividade da feira de empreendedorismo" loading="lazy"></figure>
+        </div>
+
+        <div class="cards3 cards3--info">
+          <article class="info">
+            <h3>Nossa missão</h3>
+            <!-- ALTERE AQUI A MISSÃO -->
+            <p>Promover uma formação que une aprendizagem, convivência e valores, apoiando cada estudante em seu desenvolvimento.</p>
+          </article>
+          <article class="info">
+            <h3>Proposta pedagógica</h3>
+            <!-- ALTERE AQUI A PROPOSTA PEDAGÓGICA -->
+            <p>Propor experiências que despertam a curiosidade, conectam conhecimentos e respeitam o ritmo de aprendizagem de cada estudante.</p>
+          </article>
+          <article class="info">
+            <h3>Diferenciais</h3>
+            <!-- ALTERE AQUI OS DIFERENCIAIS -->
+            <ul class="check">
+              <li>Ambiente acolhedor e respeitoso</li>
+              <li>Aprendizagem da Educação Infantil ao Fundamental II</li>
+              <li>Projetos, atividades e momentos de integração</li>
+              <li>Diálogo e parceria com as famílias</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="galeria3 galeria3--pequena">
+          <!-- ALTERE AQUI AS IMAGENS DO AMBIENTE DE APRENDIZAGEM -->
+          <figure class="card-foto"><img class="foto-vertical" src="assets/img/aluna-alfabetizacao.jpeg" alt="Aluna com cartaz sobre alfabetização" loading="lazy"></figure>
+          <figure class="card-foto"><img class="foto-vertical" src="assets/img/aluna-abc.jpeg" alt="Aluna da Educação Infantil em uniforme escolar" loading="lazy"></figure>
+          <figure class="card-foto"><img src="assets/img/feira-empreendedorismo.jpeg" alt="Alunos e equipe em atividade da feira de empreendedorismo" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ENSINO ===================== -->
+    <section class="secao" id="ensino">
+      <div class="container">
+        <h2 class="titulo">Ensino</h2>
+        <div class="cards3">
+          <!-- ALTERE AQUI O CARD DA EDUCAÇÃO INFANTIL (foto, título, texto e link) -->
+          <article class="card">
+            <div class="card__img"><img class="foto-vertical" src="assets/img/aluna-abc.jpeg" alt="Aluna da Educação Infantil em uniforme escolar" loading="lazy"></div>
+            <div class="card__corpo">
+              <h3>Educação Infantil</h3>
+              <p>Brincar, explorar e descobrir: os primeiros passos da vida escolar com carinho e segurança.</p>
+              <a href="#contato" class="btn btn--azul">SAIBA MAIS</a>
+            </div>
+          </article>
+          <!-- ALTERE AQUI O CARD DO ENSINO FUNDAMENTAL I -->
+          <article class="card">
+            <div class="card__img"><img class="foto-vertical" src="assets/img/aluna-alfabetizacao.jpeg" alt="Aluna com cartaz sobre alfabetização" loading="lazy"></div>
+            <div class="card__corpo">
+              <h3>Ensino Fundamental I</h3>
+              <p>Alfabetização, raciocínio e autonomia, construindo uma base sólida para aprender sempre.</p>
+              <a href="#contato" class="btn btn--azul">SAIBA MAIS</a>
+            </div>
+          </article>
+          <!-- ALTERE AQUI O CARD DO ENSINO FUNDAMENTAL II -->
+          <article class="card">
+            <div class="card__img"><img src="assets/img/feira-empreendedorismo.jpeg" alt="Alunos e equipe em atividade da feira de empreendedorismo" loading="lazy"></div>
+            <div class="card__corpo">
+              <h3>Ensino Fundamental II</h3>
+              <p>Pensamento crítico, protagonismo e preparação para os próximos desafios acadêmicos.</p>
+              <a href="#contato" class="btn btn--azul">SAIBA MAIS</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROJETOS ===================== -->
+    <section class="secao secao--cinza" id="projetos">
+      <div class="container">
+        <h2 class="titulo">Projetos</h2>
+        <p class="subtitulo">Experiências que aproximam o conhecimento da vida, incentivam a criatividade e valorizam as conquistas dos estudantes.</p>
+
+        <div class="cards3">
+          <!-- ADICIONE OU SUBSTITUA OS PROJETOS AQUI (copie um bloco <article> inteiro para criar outro) -->
+          <article class="card">
+            <div class="card__img"><img src="assets/img/feira-empreendedorismo.jpeg" alt="Alunos e equipe em atividade da feira de empreendedorismo" loading="lazy"></div>
+            <div class="card__corpo">
+              <h3>Feira de Empreendedorismo</h3>
+              <p>Uma oportunidade para aprender na prática, compartilhar ideias e desenvolver iniciativa em grupo.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__img"><img class="foto-vertical" src="assets/img/aluna-abc.jpeg" alt="Aluna sentada sobre blocos com as letras A, B e C" loading="lazy"></div>
+            <div class="card__corpo">
+              <h3>Descobertas do ABC</h3>
+              <p>Brincadeiras e descobertas tornam o contato com as letras uma experiência significativa.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__img"><img class="foto-vertical" src="assets/img/aluna-alfabetizacao.jpeg" alt="Aluna com cartaz sobre alfabetização" loading="lazy"></div>
+            <div class="card__corpo">
+              <h3>Aprendizagem e alfabetização</h3>
+              <p>Um registro das descobertas que acompanham o desenvolvimento da leitura e da escrita.</p>
+            </div>
+          </article>
+          <!-- PROJETO COM VÍDEO DO YOUTUBE: troque VIDEO_ID pelo código do vídeo
+               (ex.: youtube.com/watch?v=ABC123 → ABC123). Remova o comentário para ativar.
+          <article class="card">
+            <div class="card__img card__img--video">
+              <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Vídeo do projeto" loading="lazy" allowfullscreen></iframe>
+            </div>
+            <div class="card__corpo"><h3>Título do projeto</h3><p>Descrição do projeto.</p></div>
+          </article>
+          -->
+        </div>
+
+        <!-- Galeria de momentos da escola (clique para ampliar) -->
+        <div class="galeria-cabecalho">
+          <span class="galeria-cabecalho__linha" aria-hidden="true"></span>
+          <h3 class="titulo-menor">Galeria de momentos</h3>
+          <p>Um pouco do que vivemos juntos: projetos, celebrações, esporte e conquistas.</p>
+        </div>
+        <div class="galeria-grid" id="galeria">
+          <button class="thumb thumb--destaque" data-full="assets/img/interclasse-premiacao-feminina.jpeg" aria-label="Ampliar foto da premiação feminina do interclasse">
+            <img src="assets/img/interclasse-premiacao-feminina.jpeg" alt="Estudantes e equipe celebram a premiação feminina do interclasse" loading="lazy">
+            <span class="thumb__legenda">Interclasse 2026 <small>Esporte e conquistas</small></span>
+          </button>
+          <button class="thumb" data-full="assets/img/interclasse-premiacao-masculina.jpeg" aria-label="Ampliar foto da premiação masculina do interclasse">
+            <img src="assets/img/interclasse-premiacao-masculina.jpeg" alt="Estudantes e equipe na premiação masculina do interclasse" loading="lazy">
+            <span class="thumb__legenda">Interclasse 2026 <small>Espírito de equipe</small></span>
+          </button>
+          <button class="thumb" data-full="assets/img/fachada-colegio.jpeg" aria-label="Ampliar foto da fachada do Colégio Evolução">
+            <img src="assets/img/fachada-colegio.jpeg" alt="Fachada do Colégio Evolução em Porto Calvo" loading="lazy">
+            <span class="thumb__legenda">Nossa escola <small>Um espaço para crescer</small></span>
+          </button>
+          <button class="thumb thumb--destaque" data-full="assets/img/festa-fantasia-colegio.jpeg" aria-label="Ampliar foto da festa à fantasia do colégio">
+            <img src="assets/img/festa-fantasia-colegio.jpeg" alt="Alunos reunidos em uma festa à fantasia na escola" loading="lazy">
+            <span class="thumb__legenda">Festa à fantasia <small>Alegria e imaginação</small></span>
+          </button>
+          <button class="thumb" data-full="assets/img/festa-fantasia.jpeg" aria-label="Ampliar foto dos alunos na festa à fantasia">
+            <img src="assets/img/festa-fantasia.jpeg" alt="Alunos fantasiados reunidos para celebrar na escola" loading="lazy">
+            <span class="thumb__legenda">Momentos especiais <small>Celebrando juntos</small></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== VÍDEOS E MOMENTOS ESPECIAIS ===================== -->
+    <section class="secao" id="videos">
+      <div class="container">
+        <h2 class="titulo">Vídeos e momentos especiais</h2>
+        <p class="subtitulo">Dê o play e acompanhe de perto alguns momentos vividos pela nossa comunidade escolar.</p>
+        <div class="videos-grid">
+          <button class="video" data-arquivo="assets/videos/momentos-escola-1.mp4" aria-label="Reproduzir vídeo dos momentos do Colégio Evolução">
+            <video class="video__capa" src="assets/videos/momentos-escola-1.mp4" poster="assets/img/festa-fantasia.jpeg" muted playsinline preload="metadata"></video>
+            <span class="play" aria-hidden="true"></span>
+            <span class="video__legenda">Momentos do Colégio</span>
+          </button>
+          <button class="video" data-arquivo="assets/videos/momentos-escola-2.mp4" aria-label="Reproduzir vídeo das atividades do Colégio Evolução">
+            <video class="video__capa" src="assets/videos/momentos-escola-2.mp4" poster="assets/img/interclasse-premiacao-feminina.jpeg" muted playsinline preload="metadata"></video>
+            <span class="play" aria-hidden="true"></span>
+            <span class="video__legenda">Atividades e celebrações</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== MATRÍCULAS ===================== -->
+    <section class="secao matriculas" id="matriculas">
+      <div class="container">
+        <h2 class="titulo">Matrículas 2027: vamos conversar?</h2>
+        <p class="subtitulo">Conte um pouco sobre a sua família. Nossa equipe dará continuidade ao atendimento pelo WhatsApp.</p>
+        <div class="matriculas__conteudo">
+          <form class="matriculas__formulario" id="matriculaForm" aria-label="Pedido de informações sobre matrícula">
+            <div class="matriculas__introducao">
+              <span class="matriculas__etapa">PRIMEIRO CONTATO</span>
+              <h3>Vamos conversar sobre a próxima etapa da jornada escolar da sua criança.</h3>
+              <p>Preencha os dados abaixo e a mensagem será preparada para você enviar à escola.</p>
+            </div>
+            <div class="campo">
+              <label for="nomeResponsavel">Nome da mãe ou responsável</label>
+              <input id="nomeResponsavel" name="nomeResponsavel" type="text" autocomplete="name" placeholder="Como podemos chamar você?" required>
+            </div>
+            <div class="campo">
+              <label for="nomeFilha">Nome da criança ou estudante</label>
+              <input id="nomeFilha" name="nomeFilha" type="text" autocomplete="off" placeholder="Nome completo" required>
+            </div>
+            <div class="campo">
+              <label for="serieDesejada">Etapa, série ou ano desejado</label>
+              <input id="serieDesejada" name="serieDesejada" type="text" placeholder="Ex.: Educação Infantil ou 1º ano" required>
+            </div>
+            <button class="btn btn--laranja matriculas__enviar" type="submit">ENVIAR PEDIDO PELO WHATSAPP</button>
+            <p class="matriculas__privacidade">Os dados serão inseridos na mensagem do WhatsApp para a escola responder ao seu pedido. O envio só acontece quando você confirmar no aplicativo.</p>
+            <p class="matriculas__aviso" id="matriculaStatus" role="status" aria-live="polite" hidden></p>
+            <a class="matriculas__alternativa" id="matriculaAlternativa" href="#" target="_blank" rel="noopener" hidden>Abrir conversa no WhatsApp</a>
+          </form>
+          <img class="matriculas__imagem" src="assets/img/campanha-matriculas.png" alt="Matrículas abertas no Colégio Evolução" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTATO ===================== -->
+    <section class="secao secao--cinza" id="contato">
+      <div class="container">
+        <h2 class="titulo">Contato</h2>
+        <p class="subtitulo">Estamos à disposição para conversar com você e ajudar no próximo passo da jornada escolar da sua família.</p>
+        <div class="duas-colunas duas-colunas--contato">
+          <div class="contato-painel">
+            <div class="contato-painel__cabecalho">
+              <span class="contato-painel__etiqueta">FALE COM A GENTE</span>
+              <h3>Será um prazer receber sua família.</h3>
+              <p>Escolha a forma mais conveniente para entrar em contato.</p>
+            </div>
+            <ul class="contatos">
+              <li>
+                <span class="contatos__icone" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg></span>
+                <span class="contatos__texto"><strong>Visite o colégio</strong><a href="https://www.google.com/maps?q=Tv.+do+Varadouro,+74,+Porto+Calvo+-+AL,+57900-000" target="_blank" rel="noopener">Tv. do Varadouro, 74<br>Porto Calvo - AL, 57900-000</a></span>
+              </li>
+              <li>
+                <span class="contatos__icone contatos__icone--verde" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20l1.2-4.4A8.4 8.4 0 1 1 20 11.5Z"/><path d="M8.5 8.5c.5 2.8 2.2 4.5 5 5l1-1 2 1c-.2 1.1-.9 1.7-2 1.7-3.7-.4-7-3.7-7.4-7.4 0-1.1.6-1.8 1.7-2l1 2-1.3.7Z"/></svg></span>
+                <span class="contatos__texto"><strong>Telefone e WhatsApp</strong><a href="tel:+5582991699191">(82) 99169-9191</a></span>
+              </li>
+              <li>
+                <span class="contatos__icone" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></span>
+                <span class="contatos__texto"><strong>E-mail</strong><a href="mailto:colegio.evolucao2023@gmail.com">colegio.evolucao2023@gmail.com</a></span>
+              </li>
+              <li>
+                <span class="contatos__icone" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+                <span class="contatos__texto"><strong>Horário de atendimento</strong><span>Segunda a sexta, das 8h às 17h</span></span>
+              </li>
+            </ul>
+            <a class="btn btn--laranja contato-painel__botao" href="#" data-whatsapp>CONVERSAR PELO WHATSAPP</a>
+          </div>
+
+          <div class="mapa">
+            <iframe title="Localização do Colégio Evolução" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=Tv.+do+Varadouro,+74,+Porto+Calvo+-+AL,+57900-000&output=embed"></iframe>
+            <a class="mapa__legenda" href="https://www.google.com/maps?q=Tv.+do+Varadouro,+74,+Porto+Calvo+-+AL,+57900-000" target="_blank" rel="noopener">
+              <span class="mapa__pino" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg></span>
+              <span><strong>Colégio Evolução</strong><small>Tv. do Varadouro, 74 · Porto Calvo - AL</small></span>
+              <span class="mapa__seta" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== RODAPÉ ===================== -->
+  <footer class="footer">
+    <div class="footer__local"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.500a2.500 2.500 0 0 1 0 5z"/></svg> Porto Calvo - AL</div>
+    <div class="container footer__grid">
+      <div class="footer__convite">
+        <div>
+          <span class="footer__etiqueta">UM NOVO COMEÇO</span>
+          <h3>O próximo passo do seu filho(a) começa aqui.</h3>
+          <p>Fale com a nossa equipe e conheça o Colégio Evolução.</p>
+        </div>
+        <a class="btn btn--laranja" href="#matriculas">QUERO SABER SOBRE MATRÍCULAS</a>
+      </div>
+      <div>
+        <!-- ALTERE AQUI A LOGO DO RODAPÉ (versão clara/branca) -->
+        <a class="footer__marca" href="#inicio" aria-label="Colégio Evolução - voltar ao início">
+          <img src="assets/img/logo.png" alt="" width="210" height="64" loading="lazy">
+        </a>
+        <p class="footer__txt">Educação que transforma.<br>Valores que acompanham.</p>
+      </div>
+      <nav aria-label="Links do rodapé">
+        <h4>Navegação</h4>
+        <a href="#inicio">Início</a><a href="#colegio">O Colégio</a><a href="#ensino">Ensino</a><a href="#projetos">Projetos</a><a href="#matriculas">Matrículas</a><a href="#contato">Contato</a>
+      </nav>
+      <div class="footer__contato">
+        <h4>Contato</h4>
+        <!-- ALTERE AQUI OS DADOS DE CONTATO DO RODAPÉ -->
+        <a href="https://www.google.com/maps?q=Tv.+do+Varadouro,+74,+Porto+Calvo+-+AL,+57900-000" target="_blank" rel="noopener">Tv. do Varadouro, 74<br>Porto Calvo - AL, 57900-000</a>
+        <a href="tel:+5582991699191">(82) 99169-9191</a>
+        <a href="mailto:colegio.evolucao2023@gmail.com">colegio.evolucao2023@gmail.com</a>
+      </div>
+      <div class="footer__social">
+        <h4>Redes sociais</h4>
+        <!-- ALTERE AQUI OS LINKS DAS REDES SOCIAIS -->
+        <div class="redes">
+          <a class="redes__instagram" href="https://www.instagram.com/colegioevolucaoof/" target="_blank" rel="noopener noreferrer" aria-label="Instagram do Colégio Evolução">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+          </a>
+        </div>
+        <a class="footer__instagram" href="https://www.instagram.com/colegioevolucaoof/" target="_blank" rel="noopener noreferrer">@colegioevolucaoof</a>
+        <p>Acompanhe a rotina e as novidades da escola.</p>
+      </div>
+    </div>
+    <p class="footer__direitos">© <span id="ano">2026</span> Colégio Evolução. Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- Barra de WhatsApp no celular, como no layout de referência -->
+  <a class="wpp-bar" href="#" data-whatsapp>
+    <span class="wpp-bar__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.4-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.4z"/></svg></span>
+    Fale conosco pelo WhatsApp
+    <span class="wpp-bar__seta" aria-hidden="true">›</span>
+  </a>
+
+  <!-- Botão flutuante de WhatsApp (link definido no script.js) -->
+  <a class="wpp" href="#" data-whatsapp aria-label="Conversar no WhatsApp" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.600 15L2 22l5.200-1.400A10 10 0 1 0 12 2zm5.200 14.200c-.2.600-1.200 1.200-1.700 1.200-.5.100-1 .2-3.300-.7-2.800-1.200-4.600-4-4.700-4.200-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.200.1.300 0 .500l-.3.400-.4.400c-.1.100-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.100 1 2.100 1.300 2.400 1.400.3.100.5.100.6-.1l.9-1.100c.2-.3.400-.2.600-.1l1.900.9c.3.100.5.200.5.300.1.200.1.800-.1 1.400z"/></svg>
+  </a>
+
+  <!-- Janela para ampliar fotos e tocar vídeos -->
+  <div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-label="Visualização">
+    <button class="modal__fechar" id="modalFechar" aria-label="Fechar">×</button>
+    <div class="modal__conteudo" id="modalConteudo"></div>
+  </div>
+
+  <script src="script.js?v=20261204-2"></script>
+</body>
+</html>
