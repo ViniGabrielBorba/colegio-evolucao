@@ -23,12 +23,14 @@ document.addEventListener("DOMContentLoaded", () => {
   matriculaForm.addEventListener("submit", e => {
     e.preventDefault();
     const dados = new FormData(matriculaForm);
-    const mensagem = [
+    const nomeEstudante = dados.get("nomeFilha").toString().trim();
+    const mensagemDados = [
       "Olá! Gostaria de informações sobre matrícula no Colégio Evolução.",
-      `Nome da mãe ou responsável: ${dados.get("nomeResponsavel").toString().trim()}`,
-      `Nome da criança ou estudante: ${dados.get("nomeFilha").toString().trim()}`,
-      `Série/ano desejado: ${dados.get("serieDesejada").toString().trim()}`
-    ].join("\n");
+      `Nome da mãe ou responsável: ${dados.get("nomeResponsavel").toString().trim()}`
+    ];
+    if (nomeEstudante) mensagemDados.push(`Nome da criança ou estudante: ${nomeEstudante}`);
+    mensagemDados.push(`Série/ano desejado: ${dados.get("serieDesejada").toString().trim()}`);
+    const mensagem = mensagemDados.join("\n");
     const url = `https://wa.me/${WHATSAPP_NUMERO}?text=${encodeURIComponent(mensagem)}`;
     const janela = window.open(url, "_blank");
     matriculaStatus.hidden = false;
@@ -46,6 +48,81 @@ document.addEventListener("DOMContentLoaded", () => {
   /* Ano automático no rodapé */
   document.getElementById("ano").textContent = new Date().getFullYear();
 
+  /* Preferências de privacidade e carregamento do mapa externo */
+  const consentKey = "ce_privacidade_v1";
+  const cookieBanner = document.getElementById("cookieBanner");
+  const privacidadeDialog = document.getElementById("privacidadeDialog");
+  const mapaFrame = document.querySelector(".mapa iframe");
+  const mapaBloqueio = document.getElementById("mapaBloqueio");
+  const permitirMapas = document.getElementById("permitirMapas");
+  let preferencias = { mapa: false };
+  let focoAnteriorPrivacidade;
+
+  try {
+    const preferenciasSalvas = JSON.parse(localStorage.getItem(consentKey));
+    if (preferenciasSalvas && typeof preferenciasSalvas.mapa === "boolean") {
+      preferencias = preferenciasSalvas;
+    } else {
+      cookieBanner.hidden = false;
+    }
+  } catch {
+    cookieBanner.hidden = false;
+  }
+
+  function atualizarMapa() {
+    if (preferencias.mapa) {
+      if (!mapaFrame.src) mapaFrame.src = mapaFrame.dataset.src;
+      mapaFrame.hidden = false;
+      mapaBloqueio.hidden = true;
+    } else {
+      mapaFrame.removeAttribute("src");
+      mapaFrame.hidden = true;
+      mapaBloqueio.hidden = false;
+    }
+  }
+
+  function salvarPreferencias(permitirMapa) {
+    preferencias = { mapa: permitirMapa };
+    try { localStorage.setItem(consentKey, JSON.stringify(preferencias)); } catch {}
+    cookieBanner.hidden = true;
+    permitirMapas.checked = permitirMapa;
+    atualizarMapa();
+  }
+
+  function abrirPrivacidade() {
+    focoAnteriorPrivacidade = document.activeElement;
+    permitirMapas.checked = preferencias.mapa;
+    privacidadeDialog.hidden = false;
+    document.body.style.overflow = "hidden";
+    document.getElementById("salvarPreferencias").focus();
+  }
+
+  function fecharPrivacidade() {
+    if (privacidadeDialog.hidden) return;
+    privacidadeDialog.hidden = true;
+    document.body.style.overflow = "";
+    if (focoAnteriorPrivacidade) focoAnteriorPrivacidade.focus();
+  }
+
+  atualizarMapa();
+  document.getElementById("aceitarMapa").addEventListener("click", () => salvarPreferencias(true));
+  document.getElementById("recusarCookies").addEventListener("click", () => salvarPreferencias(false));
+  document.getElementById("permitirMapa").addEventListener("click", () => salvarPreferencias(true));
+  document.getElementById("abrirPreferencias").addEventListener("click", abrirPrivacidade);
+  document.getElementById("salvarPreferencias").addEventListener("click", () => {
+    salvarPreferencias(permitirMapas.checked);
+    fecharPrivacidade();
+  });
+  document.getElementById("rejeitarNoPainel").addEventListener("click", () => {
+    salvarPreferencias(false);
+    fecharPrivacidade();
+  });
+  document.getElementById("fecharPrivacidade").addEventListener("click", fecharPrivacidade);
+  document.querySelectorAll("[data-abrir-privacidade]").forEach(botao => botao.addEventListener("click", abrirPrivacidade));
+  privacidadeDialog.addEventListener("click", e => {
+    if (e.target === privacidadeDialog) fecharPrivacidade();
+  });
+
   /* Menu hambúrguer */
   const burger = document.getElementById("burger");
   const menu = document.getElementById("menu");
@@ -56,7 +133,7 @@ document.addEventListener("DOMContentLoaded", () => {
     burger.setAttribute("aria-expanded", String(abrir));
   });
   menu.querySelectorAll("a").forEach(a => a.addEventListener("click", fecharMenu));
-  document.addEventListener("keydown", e => { if (e.key === "Escape") { fecharMenu(); fecharModal(); } });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") { fecharMenu(); fecharModal(); fecharPrivacidade(); } });
 
   /* Destaque do item do menu conforme a seção visível */
   const links = [...document.querySelectorAll(".nav__link")];
@@ -89,9 +166,28 @@ document.addEventListener("DOMContentLoaded", () => {
   document.getElementById("modalFechar").addEventListener("click", fecharModal);
   modal.addEventListener("click", e => { if (e.target === modal) fecharModal(); });
 
-  document.querySelectorAll(".thumb").forEach(b => b.addEventListener("click", () => {
-    const alt = b.querySelector("img").alt;
-    abrirModal(`<img src="${b.dataset.full}" alt="${alt}">`);
+  const galeria = document.getElementById("galeria");
+  galeria.addEventListener("click", e => {
+    const item = e.target.closest(".media-item");
+    if (!item) return;
+    if (item.dataset.full) {
+      const alt = item.querySelector("img").alt;
+      abrirModal(`<img src="${item.dataset.full}" alt="${alt}">`);
+    } else if (item.dataset.arquivo) {
+      abrirModal(`<video src="${item.dataset.arquivo}" controls autoplay playsinline></video>`);
+    }
+  });
+
+  document.querySelectorAll(".galeria-filtro").forEach(filtro => filtro.addEventListener("click", () => {
+    const tipo = filtro.dataset.filtro;
+    document.querySelectorAll(".galeria-filtro").forEach(botao => {
+      const ativo = botao === filtro;
+      botao.classList.toggle("is-active", ativo);
+      botao.setAttribute("aria-pressed", String(ativo));
+    });
+    galeria.querySelectorAll(".media-item").forEach(item => {
+      item.hidden = tipo !== "todos" && item.dataset.tipo !== tipo;
+    });
   }));
 
   /* Banner com pontos no celular */
@@ -119,11 +215,4 @@ document.addEventListener("DOMContentLoaded", () => {
   ligarSlides();
   window.addEventListener("resize", ligarSlides);
 
-  document.querySelectorAll(".video").forEach(b => b.addEventListener("click", () => {
-    if (b.dataset.youtube) {
-      abrirModal(`<iframe src="https://www.youtube.com/embed/${b.dataset.youtube}?autoplay=1&rel=0" title="Vídeo" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`);
-    } else if (b.dataset.arquivo) {
-      abrirModal(`<video src="${b.dataset.arquivo}" width="576" height="1024" controls autoplay playsinline></video>`);
-    }
-  }));
 });

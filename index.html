@@ -15,10 +15,7 @@
   <!-- ALTERE AQUI O ÍCONE DA ABA (favicon) -->
   <link rel="icon" href="assets/icons/favicon.png">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261204-4">
+  <link rel="stylesheet" href="style.css?v=20261208-2">
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -105,21 +102,6 @@
       </ul>
     </section>
 
-    <!-- ===================== APRESENTAÇÃO + GALERIA ===================== -->
-    <section class="secao" id="apresentacao">
-      <div class="container">
-        <h2 class="titulo">Aprender, crescer e evoluir juntos</h2>
-        <div class="galeria3">
-          <!-- ALTERE AQUI A PRIMEIRA FOTO DA GALERIA (1200x800px, proporção 3:2) -->
-          <figure class="card-foto"><img class="foto-vertical" src="assets/img/aluna-abc.jpeg" alt="Aluna da Educação Infantil em uniforme escolar" loading="lazy"></figure>
-          <!-- ALTERE AQUI A SEGUNDA FOTO DA GALERIA -->
-          <figure class="card-foto"><img class="foto-vertical" src="assets/img/aluna-alfabetizacao.jpeg" alt="Aluna com cartaz sobre alfabetização" loading="lazy"></figure>
-          <!-- ALTERE AQUI A TERCEIRA FOTO DA GALERIA -->
-          <figure class="card-foto"><img src="assets/img/feira-empreendedorismo.jpeg" alt="Alunos e equipe em atividade da feira de empreendedorismo" loading="lazy"></figure>
-        </div>
-      </div>
-    </section>
-
     <!-- Faixa da cidade, como no layout de referência (onda laranja + azul) -->
     <div class="cidade">
       <svg class="cidade__onda" viewBox="0 0 1440 78" preserveAspectRatio="none" aria-hidden="true">
@@ -134,16 +116,12 @@
       <div class="container">
         <h2 class="titulo">O Colégio</h2>
 
-        <div class="duas-colunas">
-          <div>
+        <div class="colegio__historia">
             <!-- ALTERE AQUI O TEXTO DE APRESENTAÇÃO -->
             <h3>Apresentação</h3>
             <p>O Colégio Evolução acompanha estudantes da Educação Infantil ao Ensino Fundamental II. Aqui, aprender é também explorar interesses, desenvolver autonomia e construir relações de respeito e confiança.</p>
             <h3>Nossa história</h3>
             <p>Desde 2004, o Colégio Evolução faz parte da trajetória de famílias de Porto Calvo. São mais de duas décadas dedicadas à educação, ao desenvolvimento dos estudantes e à parceria com a comunidade.</p>
-          </div>
-          <!-- ALTERE AQUI A IMAGEM DA ESTRUTURA ESCOLAR -->
-          <figure class="card-foto card-foto--alto"><img src="assets/img/feira-empreendedorismo.jpeg" alt="Alunos e equipe em atividade da feira de empreendedorismo" loading="lazy"></figure>
         </div>
 
         <div class="cards3 cards3--info">
@@ -168,13 +146,6 @@
             </ul>
           </article>
         </div>
-
-        <div class="galeria3 galeria3--pequena">
-          <!-- ALTERE AQUI AS IMAGENS DO AMBIENTE DE APRENDIZAGEM -->
-          <figure class="card-foto"><img class="foto-vertical" src="assets/img/aluna-alfabetizacao.jpeg" alt="Aluna com cartaz sobre alfabetização" loading="lazy"></figure>
-          <figure class="card-foto"><img class="foto-vertical" src="assets/img/aluna-abc.jpeg" alt="Aluna da Educação Infantil em uniforme escolar" loading="lazy"></figure>
-          <figure class="card-foto"><img src="assets/img/feira-empreendedorismo.jpeg" alt="Alunos e equipe em atividade da feira de empreendedorismo" loading="lazy"></figure>
-        </div>
       </div>
     </section>
 
@@ -183,27 +154,21 @@
       <div class="container">
         <h2 class="titulo">Ensino</h2>
         <div class="cards3">
-          <!-- ALTERE AQUI O CARD DA EDUCAÇÃO INFANTIL (foto, título, texto e link) -->
           <article class="card">
-            <div class="card__img"><img class="foto-vertical" src="assets/img/aluna-abc.jpeg" alt="Aluna da Educação Infantil em uniforme escolar" loading="lazy"></div>
             <div class="card__corpo">
               <h3>Educação Infantil</h3>
               <p>Brincar, explorar e descobrir: os primeiros passos da vida escolar com carinho e segurança.</p>
               <a href="#contato" class="btn btn--azul">SAIBA MAIS</a>
             </div>
           </article>
-          <!-- ALTERE AQUI O CARD DO ENSINO FUNDAMENTAL I -->
           <article class="card">
-            <div class="card__img"><img class="foto-vertical" src="assets/img/aluna-alfabetizacao.jpeg" alt="Aluna com cartaz sobre alfabetização" loading="lazy"></div>
             <div class="card__corpo">
               <h3>Ensino Fundamental I</h3>
               <p>Alfabetização, raciocínio e autonomia, construindo uma base sólida para aprender sempre.</p>
               <a href="#contato" class="btn btn--azul">SAIBA MAIS</a>
             </div>
           </article>
-          <!-- ALTERE AQUI O CARD DO ENSINO FUNDAMENTAL II -->
           <article class="card">
-            <div class="card__img"><img src="assets/img/feira-empreendedorismo.jpeg" alt="Alunos e equipe em atividade da feira de empreendedorismo" loading="lazy"></div>
             <div class="card__corpo">
               <h3>Ensino Fundamental II</h3>
               <p>Pensamento crítico, protagonismo e preparação para os próximos desafios acadêmicos.</p>
@@ -223,21 +188,18 @@
         <div class="cards3">
           <!-- ADICIONE OU SUBSTITUA OS PROJETOS AQUI (copie um bloco <article> inteiro para criar outro) -->
           <article class="card">
-            <div class="card__img"><img src="assets/img/feira-empreendedorismo.jpeg" alt="Alunos e equipe em atividade da feira de empreendedorismo" loading="lazy"></div>
             <div class="card__corpo">
               <h3>Feira de Empreendedorismo</h3>
               <p>Uma oportunidade para aprender na prática, compartilhar ideias e desenvolver iniciativa em grupo.</p>
             </div>
           </article>
           <article class="card">
-            <div class="card__img"><img class="foto-vertical" src="assets/img/aluna-abc.jpeg" alt="Aluna sentada sobre blocos com as letras A, B e C" loading="lazy"></div>
             <div class="card__corpo">
               <h3>Descobertas do ABC</h3>
               <p>Brincadeiras e descobertas tornam o contato com as letras uma experiência significativa.</p>
             </div>
           </article>
           <article class="card">
-            <div class="card__img"><img class="foto-vertical" src="assets/img/aluna-alfabetizacao.jpeg" alt="Aluna com cartaz sobre alfabetização" loading="lazy"></div>
             <div class="card__corpo">
               <h3>Aprendizagem e alfabetização</h3>
               <p>Um registro das descobertas que acompanham o desenvolvimento da leitura e da escrita.</p>
@@ -254,52 +216,59 @@
           -->
         </div>
 
-        <!-- Galeria de momentos da escola (clique para ampliar) -->
+        <!-- Galeria unificada de fotos e vídeos -->
         <div class="galeria-cabecalho">
           <span class="galeria-cabecalho__linha" aria-hidden="true"></span>
-          <h3 class="titulo-menor">Galeria de momentos</h3>
-          <p>Um pouco do que vivemos juntos: projetos, celebrações, esporte e conquistas.</p>
+          <h3 class="titulo-menor">Fotos e vídeos</h3>
+          <p>Projetos, celebrações, esporte e momentos da nossa comunidade escolar.</p>
+        </div>
+        <div class="galeria-filtros" role="group" aria-label="Filtrar fotos e vídeos">
+          <button class="galeria-filtro is-active" type="button" data-filtro="todos" aria-pressed="true">Tudo</button>
+          <button class="galeria-filtro" type="button" data-filtro="foto" aria-pressed="false">Fotos</button>
+          <button class="galeria-filtro" type="button" data-filtro="video" aria-pressed="false">Vídeos</button>
         </div>
         <div class="galeria-grid" id="galeria">
-          <button class="thumb thumb--destaque" data-full="assets/img/interclasse-premiacao-feminina.jpeg" aria-label="Ampliar foto da premiação feminina do interclasse">
+          <button class="media-item media-item--destaque" type="button" data-tipo="foto" data-full="assets/img/interclasse-premiacao-feminina.jpeg" aria-label="Ampliar foto da premiação feminina do interclasse">
             <img src="assets/img/interclasse-premiacao-feminina.jpeg" alt="Estudantes e equipe celebram a premiação feminina do interclasse" loading="lazy">
-            <span class="thumb__legenda">Interclasse 2026 <small>Esporte e conquistas</small></span>
+            <span class="media-item__legenda"><strong>Interclasse 2026</strong><small>Esporte e conquistas</small></span>
           </button>
-          <button class="thumb" data-full="assets/img/interclasse-premiacao-masculina.jpeg" aria-label="Ampliar foto da premiação masculina do interclasse">
+          <button class="media-item" type="button" data-tipo="foto" data-full="assets/img/interclasse-premiacao-masculina.jpeg" aria-label="Ampliar foto da premiação masculina do interclasse">
             <img src="assets/img/interclasse-premiacao-masculina.jpeg" alt="Estudantes e equipe na premiação masculina do interclasse" loading="lazy">
-            <span class="thumb__legenda">Interclasse 2026 <small>Espírito de equipe</small></span>
+            <span class="media-item__legenda"><strong>Interclasse 2026</strong><small>Espírito de equipe</small></span>
           </button>
-          <button class="thumb" data-full="assets/img/fachada-colegio.jpeg" aria-label="Ampliar foto da fachada do Colégio Evolução">
+          <button class="media-item" type="button" data-tipo="foto" data-full="assets/img/fachada-colegio.jpeg" aria-label="Ampliar foto da fachada do Colégio Evolução">
             <img src="assets/img/fachada-colegio.jpeg" alt="Fachada do Colégio Evolução em Porto Calvo" loading="lazy">
-            <span class="thumb__legenda">Nossa escola <small>Um espaço para crescer</small></span>
+            <span class="media-item__legenda"><strong>Nossa escola</strong><small>Um espaço para crescer</small></span>
           </button>
-          <button class="thumb thumb--destaque" data-full="assets/img/festa-fantasia-colegio.jpeg" aria-label="Ampliar foto da festa à fantasia do colégio">
+          <button class="media-item media-item--destaque" type="button" data-tipo="foto" data-full="assets/img/festa-fantasia-colegio.jpeg" aria-label="Ampliar foto da festa à fantasia do colégio">
             <img src="assets/img/festa-fantasia-colegio.jpeg" alt="Alunos reunidos em uma festa à fantasia na escola" loading="lazy">
-            <span class="thumb__legenda">Festa à fantasia <small>Alegria e imaginação</small></span>
+            <span class="media-item__legenda"><strong>Festa à fantasia</strong><small>Alegria e imaginação</small></span>
           </button>
-          <button class="thumb" data-full="assets/img/festa-fantasia.jpeg" aria-label="Ampliar foto dos alunos na festa à fantasia">
+          <button class="media-item" type="button" data-tipo="foto" data-full="assets/img/festa-fantasia.jpeg" aria-label="Ampliar foto dos alunos na festa à fantasia">
             <img src="assets/img/festa-fantasia.jpeg" alt="Alunos fantasiados reunidos para celebrar na escola" loading="lazy">
-            <span class="thumb__legenda">Momentos especiais <small>Celebrando juntos</small></span>
+            <span class="media-item__legenda"><strong>Momentos especiais</strong><small>Celebrando juntos</small></span>
           </button>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================== VÍDEOS E MOMENTOS ESPECIAIS ===================== -->
-    <section class="secao" id="videos">
-      <div class="container">
-        <h2 class="titulo">Vídeos e momentos especiais</h2>
-        <p class="subtitulo">Dê o play e acompanhe de perto alguns momentos vividos pela nossa comunidade escolar.</p>
-        <div class="videos-grid">
-          <button class="video" data-arquivo="assets/videos/momentos-escola-1.mp4" aria-label="Reproduzir vídeo dos momentos do Colégio Evolução">
-            <video class="video__capa" src="assets/videos/momentos-escola-1.mp4" poster="assets/img/festa-fantasia.jpeg" muted playsinline preload="metadata"></video>
-            <span class="play" aria-hidden="true"></span>
-            <span class="video__legenda">Momentos do Colégio</span>
+          <button class="media-item" type="button" data-tipo="foto" data-full="assets/img/galeria-1.jpg" aria-label="Ampliar foto dos estudantes em uma atividade de culinária">
+            <img src="assets/img/galeria-1.jpg" alt="Estudantes participam de uma atividade de culinária na escola" loading="lazy">
+            <span class="media-item__legenda"><strong>Aprender fazendo</strong><small>Vivências na escola</small></span>
           </button>
-          <button class="video" data-arquivo="assets/videos/momentos-escola-2.mp4" aria-label="Reproduzir vídeo das atividades do Colégio Evolução">
-            <video class="video__capa" src="assets/videos/momentos-escola-2.mp4" poster="assets/img/interclasse-premiacao-feminina.jpeg" muted playsinline preload="metadata"></video>
-            <span class="play" aria-hidden="true"></span>
-            <span class="video__legenda">Atividades e celebrações</span>
+          <button class="media-item" type="button" data-tipo="foto" data-full="assets/img/galeria-2.jpg" aria-label="Ampliar foto dos estudantes em sala de aula">
+            <img src="assets/img/galeria-2.jpg" alt="Estudantes realizam uma atividade escrita em sala de aula" loading="lazy">
+            <span class="media-item__legenda"><strong>Rotina de aprendizagem</strong><small>Novas descobertas</small></span>
+          </button>
+          <button class="media-item" type="button" data-tipo="foto" data-full="assets/img/galeria-3.jpg" aria-label="Ampliar foto dos estudantes em uma atividade escolar">
+            <img src="assets/img/galeria-3.jpg" alt="Estudantes observam trabalhos em uma atividade escolar" loading="lazy">
+            <span class="media-item__legenda"><strong>Projetos e ideias</strong><small>Aprendizagem em grupo</small></span>
+          </button>
+          <button class="media-item media-item--video" type="button" data-tipo="video" data-arquivo="assets/videos/momentos-escola-1.mp4" aria-label="Reproduzir vídeo dos momentos do Colégio Evolução">
+            <video class="media-item__video" src="assets/videos/momentos-escola-1.mp4" poster="assets/img/aluna-abc.jpeg" muted playsinline preload="metadata" aria-hidden="true"></video>
+            <span class="media-item__play" aria-hidden="true"></span>
+            <span class="media-item__legenda"><strong>Momentos do Colégio</strong><small>Vídeo</small></span>
+          </button>
+          <button class="media-item media-item--video" type="button" data-tipo="video" data-arquivo="assets/videos/momentos-escola-2.mp4" aria-label="Reproduzir vídeo das atividades do Colégio Evolução">
+            <video class="media-item__video" src="assets/videos/momentos-escola-2.mp4" poster="assets/img/aluna-alfabetizacao.jpeg" muted playsinline preload="metadata" aria-hidden="true"></video>
+            <span class="media-item__play" aria-hidden="true"></span>
+            <span class="media-item__legenda"><strong>Atividades e celebrações</strong><small>Vídeo</small></span>
           </button>
         </div>
       </div>
@@ -322,15 +291,16 @@
               <input id="nomeResponsavel" name="nomeResponsavel" type="text" autocomplete="name" placeholder="Como podemos chamar você?" required>
             </div>
             <div class="campo">
-              <label for="nomeFilha">Nome da criança ou estudante</label>
-              <input id="nomeFilha" name="nomeFilha" type="text" autocomplete="off" placeholder="Nome completo" required>
+              <label for="nomeFilha">Nome da criança ou estudante (opcional)</label>
+              <input id="nomeFilha" name="nomeFilha" type="text" autocomplete="off" placeholder="Se desejar informar">
             </div>
             <div class="campo">
               <label for="serieDesejada">Etapa, série ou ano desejado</label>
               <input id="serieDesejada" name="serieDesejada" type="text" placeholder="Ex.: Educação Infantil ou 1º ano" required>
             </div>
             <button class="btn btn--laranja matriculas__enviar" type="submit">ENVIAR PEDIDO PELO WHATSAPP</button>
-            <p class="matriculas__privacidade">Os dados serão inseridos na mensagem do WhatsApp para a escola responder ao seu pedido. O envio só acontece quando você confirmar no aplicativo.</p>
+            <p class="matriculas__privacidade">Ao abrir o WhatsApp, os dados informados serão compartilhados com WhatsApp/Meta para preparar a conversa; a escola só recebe a mensagem se você a enviar. O site não armazena o cadastro. Não informe dados sensíveis. <button class="link-inline" type="button" data-abrir-privacidade>Aviso de Privacidade</button></p>
+            <label class="matriculas__confirmacao"><input type="checkbox" name="avisoPrivacidade" required><span>Li o aviso e sou responsável legal ou autorizado a fazer esta solicitação em nome do estudante.</span></label>
             <p class="matriculas__aviso" id="matriculaStatus" role="status" aria-live="polite" hidden></p>
             <a class="matriculas__alternativa" id="matriculaAlternativa" href="#" target="_blank" rel="noopener" hidden>Abrir conversa no WhatsApp</a>
           </form>
@@ -373,8 +343,13 @@
           </div>
 
           <div class="mapa">
-            <iframe title="Localização do Colégio Evolução" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-              src="https://www.google.com/maps?q=Tv.+do+Varadouro,+74,+Porto+Calvo+-+AL,+57900-000&output=embed"></iframe>
+            <div class="mapa__bloqueio" id="mapaBloqueio">
+              <span class="mapa__etiqueta">CONTEÚDO EXTERNO</span>
+              <h3>Mapa desativado</h3>
+              <p>O mapa do Google só será carregado depois da sua autorização.</p>
+              <button class="btn btn--azul" id="permitirMapa" type="button">Permitir e carregar mapa</button>
+            </div>
+            <iframe title="Localização do Colégio Evolução" data-src="https://www.google.com/maps?q=Tv.+do+Varadouro,+74,+Porto+Calvo+-+AL,+57900-000&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" hidden></iframe>
             <a class="mapa__legenda" href="https://www.google.com/maps?q=Tv.+do+Varadouro,+74,+Porto+Calvo+-+AL,+57900-000" target="_blank" rel="noopener">
               <span class="mapa__pino" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg></span>
               <span><strong>Colégio Evolução</strong><small>Tv. do Varadouro, 74 · Porto Calvo - AL</small></span>
@@ -415,6 +390,7 @@
         <a href="https://www.google.com/maps?q=Tv.+do+Varadouro,+74,+Porto+Calvo+-+AL,+57900-000" target="_blank" rel="noopener">Tv. do Varadouro, 74<br>Porto Calvo - AL, 57900-000</a>
         <a href="tel:+5582991699191">(82) 99169-9191</a>
         <a href="mailto:colegio.evolucao2023@gmail.com">colegio.evolucao2023@gmail.com</a>
+        <button class="footer__privacidade" type="button" data-abrir-privacidade>Privacidade e cookies</button>
       </div>
       <div class="footer__social">
         <h4>Redes sociais</h4>
@@ -443,12 +419,45 @@
     <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.600 15L2 22l5.200-1.400A10 10 0 1 0 12 2zm5.200 14.200c-.2.600-1.200 1.200-1.700 1.200-.5.100-1 .2-3.300-.7-2.800-1.200-4.600-4-4.700-4.200-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.200.1.300 0 .500l-.3.400-.4.400c-.1.100-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.100 1 2.100 1.300 2.400 1.400.3.100.5.100.6-.1l.9-1.100c.2-.3.400-.2.600-.1l1.900.9c.3.100.5.200.5.300.1.200.1.800-.1 1.400z"/></svg>
   </a>
 
+  <aside class="cookies" id="cookieBanner" aria-labelledby="cookieTitulo" hidden>
+    <h2 id="cookieTitulo">Privacidade e cookies</h2>
+    <p>Guardamos sua escolha neste navegador. O mapa do Google é opcional e só carrega com sua autorização. Não usamos ferramentas de publicidade ou análise.</p>
+    <div class="cookies__acoes">
+      <button class="btn btn--azul" id="aceitarMapa" type="button">Aceitar mapa</button>
+      <button class="cookies__secundario" id="recusarCookies" type="button">Rejeitar opcionais</button>
+      <button class="cookies__link" id="abrirPreferencias" type="button">Configurar</button>
+    </div>
+  </aside>
+
+  <div class="privacidade" id="privacidadeDialog" hidden role="dialog" aria-modal="true" aria-labelledby="privacidadeTitulo" tabindex="-1">
+    <section class="privacidade__painel">
+      <button class="modal__fechar" id="fecharPrivacidade" type="button" aria-label="Fechar aviso de privacidade">×</button>
+      <span class="matriculas__etapa">COLÉGIO EVOLUÇÃO</span>
+      <h2 id="privacidadeTitulo">Aviso de Privacidade</h2>
+      <div class="privacidade__texto">
+        <h3>Quem trata os dados</h3>
+        <p>O controlador é o Colégio Evolução, na Tv. do Varadouro, 74, Porto Calvo - AL. Para dúvidas ou solicitações sobre seus dados, escreva para <a href="mailto:colegio.evolucao2023@gmail.com">colegio.evolucao2023@gmail.com</a>.</p>
+        <h3>Formulário de matrícula</h3>
+        <p>O nome do responsável, a etapa desejada e, se informado, o nome do estudante são usados para responder ao pedido e realizar providências preliminares a uma possível matrícula, a pedido do responsável (art. 7º, V, da LGPD, quando aplicável). O tratamento de dados de crianças e adolescentes deve observar seu melhor interesse (art. 14 da LGPD). Ao abrir o WhatsApp, os dados preenchidos são enviados ao serviço para preparar a conversa; a escola só recebe a mensagem se você confirmar o envio. O site não mantém um banco de cadastros. O WhatsApp/Meta pode tratar os dados conforme os próprios termos e avisos de privacidade. O formulário deve ser preenchido por responsável legal ou pessoa autorizada. Evite incluir dados sensíveis.</p>
+        <h3>Cookies e serviços externos</h3>
+        <p>Este site não usa ferramentas de publicidade ou análise. Uma preferência essencial fica salva no armazenamento local do navegador para lembrar sua escolha. O mapa incorporado do Google fica bloqueado até você autorizá-lo; ao carregar ou abrir serviços externos, Google e Meta podem tratar dados técnicos conforme suas próprias políticas. Você pode alterar ou retirar a autorização do mapa a qualquer momento neste painel.</p>
+        <h3>Seus direitos</h3>
+        <p>Você pode solicitar confirmação de tratamento, acesso, correção ou outras informações previstas na LGPD pelo e-mail da escola. As mensagens do WhatsApp não ficam armazenadas pelo site; as conversas recebidas pela escola devem ser mantidas somente pelo tempo necessário para atender ao pedido, salvo obrigação legal ou necessidade de exercício regular de direitos.</p>
+      </div>
+      <label class="privacidade__opcao"><input id="permitirMapas" type="checkbox"><span><strong>Permitir mapa do Google</strong><small>Carrega um conteúdo externo que pode usar cookies e tecnologias semelhantes.</small></span></label>
+      <div class="privacidade__acoes">
+        <button class="btn btn--azul" id="salvarPreferencias" type="button">Salvar preferências</button>
+        <button class="cookies__secundario" id="rejeitarNoPainel" type="button">Rejeitar opcionais</button>
+      </div>
+    </section>
+  </div>
+
   <!-- Janela para ampliar fotos e tocar vídeos -->
   <div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-label="Visualização">
     <button class="modal__fechar" id="modalFechar" aria-label="Fechar">×</button>
     <div class="modal__conteudo" id="modalConteudo"></div>
   </div>
 
-  <script src="script.js?v=20261204-2"></script>
+  <script src="script.js?v=20261208-2"></script>
 </body>
 </html>
