@@ -11,8 +11,12 @@ Abra `index.html` no navegador ou inicie um servidor local na pasta do projeto. 
 - `index.html`: conteúdo e estrutura da página.
 - `style.css`: estilos e layout responsivo.
 - `script.js`: interações e formulário de matrícula enviado pelo WhatsApp.
-- `assets/img/`: fotos, logotipo e imagens da escola.
-- `assets/videos/`: vídeos da galeria.
+- `assets/img/`: imagens usadas pelo site.
+- `assets/img/galeria/`: fotos de eventos e atividades da galeria.
+- `assets/img/identidade/`: versões adicionais do logotipo.
+- `assets/img/importadas/`: cópias originais de arquivos já presentes na biblioteca.
+- `assets/videos/galeria/`: novos vídeos exibidos na galeria.
+- `assets/videos/importados/`: cópias originais de vídeos já presentes na biblioteca.
 
 ## Publicação
 

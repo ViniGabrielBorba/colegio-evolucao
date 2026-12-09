@@ -15,7 +15,7 @@
   <!-- ALTERE AQUI O ÍCONE DA ABA (favicon) -->
   <link rel="icon" href="assets/icons/favicon.png">
 
-  <link rel="stylesheet" href="style.css?v=20261208-2">
+  <link rel="stylesheet" href="style.css?v=20261208-3">
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -37,6 +37,7 @@
         <a href="#colegio" class="nav__link">O Colégio</a>
         <a href="#ensino" class="nav__link">Ensino</a>
         <a href="#projetos" class="nav__link">Projetos</a>
+        <a href="#galeria" class="nav__link nav__link--destaque">Galeria</a>
         <a href="#matriculas" class="nav__link">Matrículas</a>
         <a href="#contato" class="nav__link">Contato</a>
         <!-- Botão que aparece dentro do menu só no celular -->
@@ -72,6 +73,7 @@
           <p>Da Educação Infantil ao Ensino Fundamental II, cada etapa é uma oportunidade de aprender, descobrir e crescer com confiança.</p>
           <div class="hero__botoes">
             <a href="#colegio" class="btn btn--laranja">QUERO CONHECER</a>
+            <a href="#galeria" class="btn btn--contorno">VER A GALERIA</a>
             <!-- O link do WhatsApp é definido no script.js (variável WHATSAPP_NUMERO) -->
             <a href="#contato" class="btn btn--contorno" data-whatsapp>FALE COM A ESCOLA</a>
           </div>
@@ -216,21 +218,45 @@
           -->
         </div>
 
-        <!-- Galeria unificada de fotos e vídeos -->
-        <div class="galeria-cabecalho">
-          <span class="galeria-cabecalho__linha" aria-hidden="true"></span>
-          <h3 class="titulo-menor">Fotos e vídeos</h3>
-          <p>Projetos, celebrações, esporte e momentos da nossa comunidade escolar.</p>
+        <a class="projetos__galeria-link" href="#galeria"><span>Registros da vida escolar</span><strong>Explore fotos e vídeos da comunidade <span aria-hidden="true">→</span></strong></a>
+      </div>
+    </section>
+
+    <!-- ===================== GALERIA ===================== -->
+    <section class="secao secao--cinza galeria-secao" id="galeria">
+      <div class="container">
+        <div class="galeria-intro">
+          <div>
+            <span class="galeria-intro__etiqueta">POR DENTRO DO COLÉGIO</span>
+            <h2>A escola em movimento.</h2>
+          </div>
+          <p>Feiras, descobertas, celebrações e encontros que fazem parte da nossa história.</p>
         </div>
         <div class="galeria-filtros" role="group" aria-label="Filtrar fotos e vídeos">
           <button class="galeria-filtro is-active" type="button" data-filtro="todos" aria-pressed="true">Tudo</button>
           <button class="galeria-filtro" type="button" data-filtro="foto" aria-pressed="false">Fotos</button>
           <button class="galeria-filtro" type="button" data-filtro="video" aria-pressed="false">Vídeos</button>
         </div>
-        <div class="galeria-grid" id="galeria">
+        <div class="galeria-grid">
           <button class="media-item media-item--destaque" type="button" data-tipo="foto" data-full="assets/img/interclasse-premiacao-feminina.jpeg" aria-label="Ampliar foto da premiação feminina do interclasse">
             <img src="assets/img/interclasse-premiacao-feminina.jpeg" alt="Estudantes e equipe celebram a premiação feminina do interclasse" loading="lazy">
             <span class="media-item__legenda"><strong>Interclasse 2026</strong><small>Esporte e conquistas</small></span>
+          </button>
+          <button class="media-item media-item--wide" type="button" data-tipo="foto" data-full="assets/img/galeria/feira-empreendedorismo-2026.jpg" aria-label="Ampliar foto da Feira de Empreendedorismo e Cultura">
+            <img src="assets/img/galeria/feira-empreendedorismo-2026.jpg" alt="Estudantes reunidos na Feira de Empreendedorismo e Cultura do Colégio Evolução" loading="lazy">
+            <span class="media-item__legenda"><strong>Feira de Empreendedorismo e Cultura</strong><small>Ideias que ganham vida</small></span>
+          </button>
+          <button class="media-item media-item--vertical" type="button" data-tipo="foto" data-full="assets/img/galeria/atividade-feira.jpg" aria-label="Ampliar foto de estudantes em atividade escolar">
+            <img src="assets/img/galeria/atividade-feira.jpg" alt="Professor conversa com estudantes durante uma atividade escolar" loading="lazy">
+            <span class="media-item__legenda"><strong>Aprender na prática</strong><small>Vivências escolares</small></span>
+          </button>
+          <button class="media-item media-item--vertical" type="button" data-tipo="foto" data-full="assets/img/galeria/doutora-do-abc.jpg" aria-label="Ampliar retrato de aluna com placa do ABC">
+            <img src="assets/img/galeria/doutora-do-abc.jpg" alt="Aluna posa com placa da Doutora do ABC" loading="lazy">
+            <span class="media-item__legenda"><strong>Doutora do ABC</strong><small>Pequenas grandes conquistas</small></span>
+          </button>
+          <button class="media-item media-item--vertical" type="button" data-tipo="foto" data-full="assets/img/galeria/descobertas-abc.jpg" aria-label="Ampliar foto de aluna sobre blocos com letras">
+            <img src="assets/img/galeria/descobertas-abc.jpg" alt="Aluna sentada sobre blocos coloridos com as letras A, B e C" loading="lazy">
+            <span class="media-item__legenda"><strong>Descobertas do ABC</strong><small>Aprender brincando</small></span>
           </button>
           <button class="media-item" type="button" data-tipo="foto" data-full="assets/img/interclasse-premiacao-masculina.jpeg" aria-label="Ampliar foto da premiação masculina do interclasse">
             <img src="assets/img/interclasse-premiacao-masculina.jpeg" alt="Estudantes e equipe na premiação masculina do interclasse" loading="lazy">
@@ -260,15 +286,30 @@
             <img src="assets/img/galeria-3.jpg" alt="Estudantes observam trabalhos em uma atividade escolar" loading="lazy">
             <span class="media-item__legenda"><strong>Projetos e ideias</strong><small>Aprendizagem em grupo</small></span>
           </button>
-          <button class="media-item media-item--video" type="button" data-tipo="video" data-arquivo="assets/videos/momentos-escola-1.mp4" aria-label="Reproduzir vídeo dos momentos do Colégio Evolução">
-            <video class="media-item__video" src="assets/videos/momentos-escola-1.mp4" poster="assets/img/aluna-abc.jpeg" muted playsinline preload="metadata" aria-hidden="true"></video>
+          <button class="media-item media-item--video media-item--vertical" type="button" data-tipo="video" data-arquivo="assets/videos/momentos-escola-1.mp4" aria-label="Reproduzir vídeo dos momentos do Colégio Evolução">
+            <video class="media-item__video" src="assets/videos/momentos-escola-1.mp4" poster="assets/img/festa-fantasia.jpeg" muted playsinline preload="metadata" aria-hidden="true"></video>
             <span class="media-item__play" aria-hidden="true"></span>
             <span class="media-item__legenda"><strong>Momentos do Colégio</strong><small>Vídeo</small></span>
           </button>
-          <button class="media-item media-item--video" type="button" data-tipo="video" data-arquivo="assets/videos/momentos-escola-2.mp4" aria-label="Reproduzir vídeo das atividades do Colégio Evolução">
-            <video class="media-item__video" src="assets/videos/momentos-escola-2.mp4" poster="assets/img/aluna-alfabetizacao.jpeg" muted playsinline preload="metadata" aria-hidden="true"></video>
+          <button class="media-item media-item--video media-item--vertical" type="button" data-tipo="video" data-arquivo="assets/videos/momentos-escola-2.mp4" aria-label="Reproduzir vídeo das atividades do Colégio Evolução">
+            <video class="media-item__video" src="assets/videos/momentos-escola-2.mp4" poster="assets/img/interclasse-premiacao-feminina.jpeg" muted playsinline preload="metadata" aria-hidden="true"></video>
             <span class="media-item__play" aria-hidden="true"></span>
             <span class="media-item__legenda"><strong>Atividades e celebrações</strong><small>Vídeo</small></span>
+          </button>
+          <button class="media-item media-item--video media-item--vertical" type="button" data-tipo="video" data-arquivo="assets/videos/galeria/feira-escolar.mp4" aria-label="Reproduzir vídeo da feira escolar">
+            <video class="media-item__video" src="assets/videos/galeria/feira-escolar.mp4" poster="assets/img/galeria/atividade-feira.jpg" muted playsinline preload="metadata" aria-hidden="true"></video>
+            <span class="media-item__play" aria-hidden="true"></span>
+            <span class="media-item__legenda"><strong>Feira escolar</strong><small>Experiências e descobertas</small></span>
+          </button>
+          <button class="media-item media-item--video media-item--wide" type="button" data-tipo="video" data-arquivo="assets/videos/galeria/festa-cultural.mp4" aria-label="Reproduzir vídeo da festa cultural">
+            <video class="media-item__video" src="assets/videos/galeria/festa-cultural.mp4" muted playsinline preload="metadata" aria-hidden="true"></video>
+            <span class="media-item__play" aria-hidden="true"></span>
+            <span class="media-item__legenda"><strong>Festa cultural</strong><small>Encontros da comunidade</small></span>
+          </button>
+          <button class="media-item media-item--video media-item--vertical" type="button" data-tipo="video" data-arquivo="assets/videos/galeria/comunidade-escolar.mp4" aria-label="Reproduzir vídeo de encontro da comunidade escolar">
+            <video class="media-item__video" src="assets/videos/galeria/comunidade-escolar.mp4" poster="assets/img/galeria/feira-empreendedorismo-2026.jpg" muted playsinline preload="metadata" aria-hidden="true"></video>
+            <span class="media-item__play" aria-hidden="true"></span>
+            <span class="media-item__legenda"><strong>Comunidade escolar</strong><small>Momentos que aproximam</small></span>
           </button>
         </div>
       </div>
