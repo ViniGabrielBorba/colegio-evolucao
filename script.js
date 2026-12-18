@@ -186,7 +186,9 @@ document.addEventListener("DOMContentLoaded", () => {
       botao.setAttribute("aria-pressed", String(ativo));
     });
     galeria.querySelectorAll(".media-item").forEach(item => {
-      item.hidden = tipo !== "todos" && item.dataset.tipo !== tipo;
+      item.hidden = tipo === "ifal2026"
+        ? item.dataset.categoria !== tipo
+        : tipo !== "todos" && item.dataset.tipo !== tipo;
     });
   }));
 
