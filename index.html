@@ -34,6 +34,7 @@
       <!-- MENU (cada href aponta para o id de uma seção) -->
       <nav class="nav" id="menu" aria-label="Menu principal">
         <a href="#inicio" class="nav__link is-active">Início</a>
+        <a href="#noticias" class="nav__link">Notícias</a>
         <a href="#colegio" class="nav__link">Colégio</a>
         <a href="#ensino" class="nav__link">Ensino</a>
         <a href="#projetos" class="nav__link">Projetos</a>
@@ -112,6 +113,60 @@
       </svg>
       <p class="cidade__barra"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg> Porto Calvo - AL</p>
     </div>
+
+    <!-- ===================== NOTÍCIAS ===================== -->
+    <section class="secao secao--cinza noticias-secao" id="noticias">
+      <div class="container">
+        <h2 class="titulo">Notícias</h2>
+        <article class="noticia">
+          <header class="noticia__cabecalho">
+            <span>CONQUISTAS • 2026</span>
+            <h3>Aprovados no IFAL 2026</h3>
+          </header>
+          <div class="noticia__texto">
+            <h4>🎉 PARABÉNS, APROVADOS NO IFAL! 🎓💙🧡</h4>
+            <p>O Colégio Evolução está imensamente orgulhoso de cada aluno que conquistou sua aprovação no Instituto Federal de Alagoas (IFAL)!</p>
+            <p>Essa vitória é fruto de dedicação, esforço, disciplina e perseverança. Cada conquista representa um sonho que começa a se tornar realidade!</p>
+            <p>Vocês são motivo de orgulho para toda a família Evolução! Que essa nova etapa seja repleta de aprendizado, oportunidades e grandes realizações.</p>
+            <p>Aos nossos alunos, nossos parabéns! Aos professores e às famílias, nossa gratidão por fazerem parte dessa caminhada!</p>
+            <p><strong>VOCÊS CONSEGUIRAM! E ISSO É SÓ O COMEÇO! 🏆</strong></p>
+            <p>💙🧡 Colégio Evolução  Educação que transforma sonhos em conquistas!</p>
+          </div>
+          <div class="noticia__fotos" aria-label="Fotos dos aprovados no IFAL">
+            <figure class="noticia__foto">
+              <button class="noticia__imagem" type="button" data-full="assets/img/galeria/ifal-2026-sara-farias.jpg" aria-label="Ampliar arte de Sara Farias, aprovada em 8º lugar em Hospedagem no IFAL">
+                <img src="assets/img/galeria/ifal-2026-sara-farias.jpg" alt="Sara Farias, do Colégio Evolução, aprovada em 8º lugar em Hospedagem no IFAL" loading="lazy">
+              </button>
+              <figcaption><strong>Sara Farias</strong><span>8º lugar | Hospedagem Vesper</span></figcaption>
+            </figure>
+            <figure class="noticia__foto">
+              <button class="noticia__imagem" type="button" data-full="assets/img/galeria/ifal-2026-pedro-lucas.jpg" aria-label="Ampliar arte de Pedro Lucas, aprovado como 2º suplente em Hospedagem no IFAL">
+                <img src="assets/img/galeria/ifal-2026-pedro-lucas.jpg" alt="Pedro Lucas, do Colégio Evolução, aprovado como 2º suplente em Hospedagem no IFAL" loading="lazy">
+              </button>
+              <figcaption><strong>Pedro Lucas</strong><span>2º suplente | Hospedagem Vesper</span></figcaption>
+            </figure>
+            <figure class="noticia__foto">
+              <button class="noticia__imagem" type="button" data-full="assets/img/galeria/ifal-2026-joyce-maria-cavalcante.jpg" aria-label="Ampliar arte de Joyce Maria Cavalcante, aprovada em 1º lugar em Hospedagem no IFAL">
+                <img src="assets/img/galeria/ifal-2026-joyce-maria-cavalcante.jpg" alt="Joyce Maria Cavalcante, do Colégio Evolução, aprovada em 1º lugar em Hospedagem no IFAL" loading="lazy">
+              </button>
+              <figcaption><strong>Joyce Maria Cavalcante</strong><span>1º lugar | Hospedagem Vesper</span></figcaption>
+            </figure>
+            <figure class="noticia__foto">
+              <button class="noticia__imagem" type="button" data-full="assets/img/galeria/ifal-2026-mariella-ester-araujo.jpg" aria-label="Ampliar arte de Mariella Ester Araújo, aprovada em 2º lugar em Hospedagem no IFAL">
+                <img src="assets/img/galeria/ifal-2026-mariella-ester-araujo.jpg" alt="Mariella Ester Araújo, do Colégio Evolução, aprovada em 2º lugar em Hospedagem no IFAL" loading="lazy">
+              </button>
+              <figcaption><strong>Mariella Ester Araújo</strong><span>2º lugar | Hospedagem Vesper</span></figcaption>
+            </figure>
+            <figure class="noticia__foto">
+              <button class="noticia__imagem" type="button" data-full="assets/img/galeria/ifal-2026-catarina-mendonca.jpg" aria-label="Ampliar arte de Catarina Mendonça, aprovada em 7º lugar em Hospedagem no IFAL">
+                <img src="assets/img/galeria/ifal-2026-catarina-mendonca.jpg" alt="Catarina Mendonça, do Colégio Evolução, aprovada em 7º lugar em Hospedagem no IFAL" loading="lazy">
+              </button>
+              <figcaption><strong>Catarina Mendonça</strong><span>7º lugar | Hospedagem Vesper</span></figcaption>
+            </figure>
+          </div>
+        </article>
+      </div>
+    </section>
 
     <!-- ===================== O COLÉGIO ===================== -->
     <section class="secao secao--cinza" id="colegio">
@@ -236,38 +291,8 @@
           <button class="galeria-filtro is-active" type="button" data-filtro="todos" aria-pressed="true">Tudo</button>
           <button class="galeria-filtro" type="button" data-filtro="foto" aria-pressed="false">Fotos</button>
           <button class="galeria-filtro" type="button" data-filtro="video" aria-pressed="false">Vídeos</button>
-          <button class="galeria-filtro" type="button" data-filtro="ifal2026" aria-pressed="false">Aprovados no IFAL 2026</button>
-        </div>
-        <div class="galeria-mensagem">
-          <h3>🎉 PARABÉNS, APROVADOS NO IFAL! 🎓💙🧡</h3>
-          <p>O Colégio Evolução está imensamente orgulhoso de cada aluno que conquistou sua aprovação no Instituto Federal de Alagoas (IFAL)!</p>
-          <p>Essa vitória é fruto de dedicação, esforço, disciplina e perseverança. Cada conquista representa um sonho que começa a se tornar realidade!</p>
-          <p>Vocês são motivo de orgulho para toda a família Evolução! Que essa nova etapa seja repleta de aprendizado, oportunidades e grandes realizações.</p>
-          <p>Aos nossos alunos, nossos parabéns! Aos professores e às famílias, nossa gratidão por fazerem parte dessa caminhada!</p>
-          <p><strong>VOCÊS CONSEGUIRAM! E ISSO É SÓ O COMEÇO! 🏆</strong></p>
-          <p>💙🧡 Colégio Evolução  Educação que transforma sonhos em conquistas!</p>
         </div>
         <div class="galeria-grid">
-          <button class="media-item media-item--quadrado" type="button" data-tipo="foto" data-categoria="ifal2026" data-full="assets/img/galeria/ifal-2026-sara-farias.jpg" aria-label="Ampliar arte de Sara Farias, aprovada em 8º lugar em Hospedagem no IFAL">
-            <img src="assets/img/galeria/ifal-2026-sara-farias.jpg" alt="Sara Farias, do Colégio Evolução, aprovada em 8º lugar em Hospedagem no IFAL" loading="lazy">
-            <span class="media-item__legenda"><strong>Sara Farias</strong><small>8º lugar | Hospedagem Vesper</small></span>
-          </button>
-          <button class="media-item media-item--quadrado" type="button" data-tipo="foto" data-categoria="ifal2026" data-full="assets/img/galeria/ifal-2026-pedro-lucas.jpg" aria-label="Ampliar arte de Pedro Lucas, aprovado como 2º suplente em Hospedagem no IFAL">
-            <img src="assets/img/galeria/ifal-2026-pedro-lucas.jpg" alt="Pedro Lucas, do Colégio Evolução, aprovado como 2º suplente em Hospedagem no IFAL" loading="lazy">
-            <span class="media-item__legenda"><strong>Pedro Lucas</strong><small>2º suplente | Hospedagem Vesper</small></span>
-          </button>
-          <button class="media-item media-item--quadrado" type="button" data-tipo="foto" data-categoria="ifal2026" data-full="assets/img/galeria/ifal-2026-joyce-maria-cavalcante.jpg" aria-label="Ampliar arte de Joyce Maria Cavalcante, aprovada em 1º lugar em Hospedagem no IFAL">
-            <img src="assets/img/galeria/ifal-2026-joyce-maria-cavalcante.jpg" alt="Joyce Maria Cavalcante, do Colégio Evolução, aprovada em 1º lugar em Hospedagem no IFAL" loading="lazy">
-            <span class="media-item__legenda"><strong>Joyce Maria Cavalcante</strong><small>1º lugar | Hospedagem Vesper</small></span>
-          </button>
-          <button class="media-item media-item--quadrado" type="button" data-tipo="foto" data-categoria="ifal2026" data-full="assets/img/galeria/ifal-2026-mariella-ester-araujo.jpg" aria-label="Ampliar arte de Mariella Ester Araújo, aprovada em 2º lugar em Hospedagem no IFAL">
-            <img src="assets/img/galeria/ifal-2026-mariella-ester-araujo.jpg" alt="Mariella Ester Araújo, do Colégio Evolução, aprovada em 2º lugar em Hospedagem no IFAL" loading="lazy">
-            <span class="media-item__legenda"><strong>Mariella Ester Araújo</strong><small>2º lugar | Hospedagem Vesper</small></span>
-          </button>
-          <button class="media-item media-item--quadrado" type="button" data-tipo="foto" data-categoria="ifal2026" data-full="assets/img/galeria/ifal-2026-catarina-mendonca.jpg" aria-label="Ampliar arte de Catarina Mendonça, aprovada em 7º lugar em Hospedagem no IFAL">
-            <img src="assets/img/galeria/ifal-2026-catarina-mendonca.jpg" alt="Catarina Mendonça, do Colégio Evolução, aprovada em 7º lugar em Hospedagem no IFAL" loading="lazy">
-            <span class="media-item__legenda"><strong>Catarina Mendonça</strong><small>7º lugar | Hospedagem Vesper</small></span>
-          </button>
           <button class="media-item media-item--destaque" type="button" data-tipo="foto" data-full="assets/img/interclasse-premiacao-feminina.jpeg" aria-label="Ampliar foto da premiação feminina do interclasse">
             <img src="assets/img/interclasse-premiacao-feminina.jpeg" alt="Estudantes e equipe celebram a premiação feminina do interclasse" loading="lazy">
             <span class="media-item__legenda"><strong>Interclasse 2026</strong><small>Esporte e conquistas</small></span>
