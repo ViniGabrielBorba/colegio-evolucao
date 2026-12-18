@@ -118,7 +118,8 @@
     <section class="secao secao--cinza noticias-secao" id="noticias">
       <div class="container">
         <h2 class="titulo">Notícias</h2>
-        <article class="noticia">
+        <div class="noticias-carrossel" data-noticias-carrossel role="region" aria-roledescription="carrossel" aria-label="Notícias do Colégio Evolução">
+        <article class="noticia" data-noticia-slide role="group" aria-roledescription="slide" aria-label="1 de 2">
           <header class="noticia__cabecalho">
             <span>CONQUISTAS • 2026</span>
             <h3>Aprovados no IFAL 2026</h3>
@@ -165,6 +166,62 @@
             </figure>
           </div>
         </article>
+        <article class="noticia" data-noticia-slide role="group" aria-roledescription="slide" aria-label="2 de 2" hidden>
+          <header class="noticia__cabecalho">
+            <span>CELEBRAÇÃO • 2026</span>
+            <h3>Encerramento do Ano Letivo no Clube Municipal</h3>
+          </header>
+          <div class="noticia__texto">
+            <h4>🎉 Encerramento do Ano Letivo no Clube Municipal! ☀️🎈</h4>
+            <p>Foi um dia de muita alegria, diversão e momentos especiais! Para celebrar o encerramento de mais um ano letivo, nossos alunos participaram de uma programação preparada com muito carinho no Clube Municipal.</p>
+            <p>A comemoração contou com brinquedos, banho de espuma, sorvete, picolé, pipoca e algodão-doce, garantindo muitos sorrisos, brincadeiras e momentos inesquecíveis! 🍦🍭🍿</p>
+            <p>Mais do que uma festa, foi uma oportunidade de celebrar as conquistas, as amizades e todas as experiências vividas ao longo do ano.</p>
+            <p>Que essas boas lembranças acompanhem nossos alunos e que o próximo ano venha repleto de novas descobertas e aprendizados!</p>
+            <p><strong>Foi um encerramento cheio de alegria, carinho e diversão! ❤️🎊</strong></p>
+          </div>
+          <div class="noticia__fotos" role="group" aria-label="Fotos e vídeo do encerramento do ano letivo">
+            <figure class="noticia__foto">
+              <button class="noticia__imagem" type="button" data-full="assets/img/galeria/encerramento-ano-letivo-2026-01.jpg" aria-label="Ampliar foto dos alunos brincando no banho de espuma">
+                <img src="assets/img/galeria/encerramento-ano-letivo-2026-01.jpg" alt="Alunos se divertem durante o banho de espuma no Clube Municipal" loading="lazy">
+              </button>
+              <figcaption><strong>Banho de espuma</strong><span>Um dia de muita diversão</span></figcaption>
+            </figure>
+            <figure class="noticia__foto">
+              <button class="noticia__imagem" type="button" data-full="assets/img/galeria/encerramento-ano-letivo-2026-02.jpg" aria-label="Ampliar foto dos alunos no banho de espuma">
+                <img src="assets/img/galeria/encerramento-ano-letivo-2026-02.jpg" alt="Estudantes brincam juntos na espuma durante a comemoração" loading="lazy">
+              </button>
+              <figcaption><strong>Brincadeiras e sorrisos</strong><span>Momentos para guardar</span></figcaption>
+            </figure>
+            <figure class="noticia__foto">
+              <button class="noticia__imagem" type="button" data-full="assets/img/galeria/encerramento-ano-letivo-2026-03.jpg" aria-label="Ampliar foto dos alunos brincando na cama elástica">
+                <img src="assets/img/galeria/encerramento-ano-letivo-2026-03.jpg" alt="Alunos se divertem na cama elástica do Clube Municipal" loading="lazy">
+              </button>
+              <figcaption><strong>Brinquedos</strong><span>Alegria do começo ao fim</span></figcaption>
+            </figure>
+            <figure class="noticia__foto">
+              <button class="noticia__imagem" type="button" data-full="assets/img/galeria/encerramento-ano-letivo-2026-04.jpg" aria-label="Ampliar foto de aluna durante o banho de espuma">
+                <img src="assets/img/galeria/encerramento-ano-letivo-2026-04.jpg" alt="Aluna sorri durante a brincadeira de banho de espuma" loading="lazy">
+              </button>
+              <figcaption><strong>Boas lembranças</strong><span>Um encerramento especial</span></figcaption>
+            </figure>
+            <figure class="noticia__foto noticia__foto--video">
+              <video class="noticia__video" controls playsinline preload="metadata" poster="assets/img/galeria/encerramento-ano-letivo-2026-01.jpg" aria-label="Vídeo do encerramento do ano letivo no Clube Municipal">
+                <source src="assets/videos/galeria/encerramento-ano-letivo-2026.mp4" type="video/mp4">
+                Seu navegador não consegue reproduzir este vídeo.
+              </video>
+              <figcaption><strong>Festa no Clube Municipal</strong><span>Assista aos momentos da comemoração</span></figcaption>
+            </figure>
+          </div>
+        </article>
+        <div class="noticias-carrossel__controles">
+          <button class="noticias-carrossel__botao" type="button" data-noticia-anterior aria-label="Ver notícia anterior">← Anterior</button>
+          <div class="noticias-carrossel__indicadores" role="group" aria-label="Selecionar notícia">
+            <button type="button" data-noticia-ir="0" aria-label="Mostrar notícia 1: Aprovados no IFAL 2026" aria-pressed="true">01</button>
+            <button type="button" data-noticia-ir="1" aria-label="Mostrar notícia 2: Encerramento do Ano Letivo" aria-pressed="false">02</button>
+          </div>
+          <button class="noticias-carrossel__botao noticias-carrossel__botao--proximo" type="button" data-noticia-proxima aria-label="Ver próxima notícia">Próxima →</button>
+        </div>
+        </div>
       </div>
     </section>
 

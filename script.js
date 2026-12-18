@@ -189,6 +189,30 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }));
 
+  const noticiasCarrossel = document.querySelector("[data-noticias-carrossel]");
+  if (noticiasCarrossel) {
+    const slidesNoticias = [...noticiasCarrossel.querySelectorAll("[data-noticia-slide]")];
+    const indicadoresNoticias = [...noticiasCarrossel.querySelectorAll("[data-noticia-ir]")];
+    let noticiaAtual = 0;
+
+    const mostrarNoticia = indice => {
+      noticiaAtual = (indice + slidesNoticias.length) % slidesNoticias.length;
+      slidesNoticias.forEach((slide, i) => {
+        const ativo = i === noticiaAtual;
+        slide.hidden = !ativo;
+        slide.setAttribute("aria-hidden", String(!ativo));
+        if (!ativo) slide.querySelectorAll("video").forEach(video => video.pause());
+      });
+      indicadoresNoticias.forEach((botao, i) => {
+        botao.setAttribute("aria-pressed", String(i === noticiaAtual));
+      });
+    };
+
+    noticiasCarrossel.querySelector("[data-noticia-anterior]").addEventListener("click", () => mostrarNoticia(noticiaAtual - 1));
+    noticiasCarrossel.querySelector("[data-noticia-proxima]").addEventListener("click", () => mostrarNoticia(noticiaAtual + 1));
+    indicadoresNoticias.forEach(botao => botao.addEventListener("click", () => mostrarNoticia(Number(botao.dataset.noticiaIr))));
+  }
+
   /* Banner com pontos no celular */
   const slides = [...document.querySelectorAll(".hero__slide")];
   const dots = [...document.querySelectorAll(".hero__dots button")];
